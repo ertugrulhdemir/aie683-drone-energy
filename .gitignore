@@ -1,0 +1,8 @@
+data/raw/*
+!data/raw/README.txt
+data/processed/
+__pycache__/
+.venv/
+mlruns/
+_to_delete/
+report/
